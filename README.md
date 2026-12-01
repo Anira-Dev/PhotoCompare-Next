@@ -1,6 +1,6 @@
 # Photo Compare Next
 
-一款专注于「照片对比」的 Android 应用：把同一相册里的两张照片上下叠放，独立翻页、同步缩放平移，快速挑出更满意的那一张。本仓库 fork 自 [Simon Niederberger 的 image-compare](https://github.com/SiRan-Dev/image-compare)，并在其原功能基础上使用 **Jetpack Compose** 进行了完整重写与扩展。
+一款专注于「照片对比」的 Android 应用：把同一相册里的两张照片上下叠放，独立翻页、同步缩放平移，快速挑出更满意的那一张。本仓库 fork 自 [Simon Niederberger 的 image-compare](https://github.com/sniederb/photocompare)，并在其原功能基础上使用 **Jetpack Compose** 进行了完整重写与扩展。
 
 > 上游原版基于 Java + View + XML（SubsamplingScaleImageView + Glide + ViewPager）。本仓库已迁移到 Kotlin + Compose + Coil + Media3，应用包名同步迁移至 `com.sirandev.photocompare`。
 
@@ -110,7 +110,7 @@ MainActivity  ──  NavGraph（Navigation Compose）
 
 ## 致谢
 
-- 原项目作者 [Simon Niederberger](https://github.com/SiRan-Dev/image-compare)，本仓库的对比同步逻辑、删除流程与整体交互范式均源自其设计与实现。
+- 原项目作者 [Simon Niederberger](https://github.com/sniederb/photocompare)，本仓库的对比同步逻辑、删除流程与整体交互范式均源自其设计与实现。
 - [Jetpack Compose](https://developer.android.com/jetpack/compose)
 - [Coil](https://github.com/coil-kt/coil)
 - [Media3](https://github.com/androidx/media)
